@@ -22,3 +22,12 @@
 | 💡 | `:bulb:` | 주석 추가 · 수정 | Add or update comments in source code. |
 | 🙈 | `:see_no_evil:` | .gitignore 파일 추가 · 수정 | Add or update a .gitignore file. |
 | 📸 | `:image:` | image 파일 추가/업데이트 | Add or update image files. |
+
+<br><br>
+# 🏠 Git Branch Guide
+
+<br><br>
+# 🔀 Merge Guide
+
+<br><br>
+# ✔️ PR Guide
