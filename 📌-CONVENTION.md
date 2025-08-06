@@ -79,11 +79,8 @@ resolves #
 라우트 그룹 | (lower) | /(user)/cart | /cart
 프라이빗 라우팅 | _lower | /_components | /
 동적 세그먼트 | [lower] | /[categoryId]/[itemId] | /books/123
-Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a<br>
-/shop/a/b |   |   |  
-/shop/a/b/c |   |   |  
-Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop<br>
-/shop/a/b |   |   |  
+Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a /shop/a/b/b |   |   |   
+Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop /shop/a/b |   |   |  
 
 <br><br>
 
