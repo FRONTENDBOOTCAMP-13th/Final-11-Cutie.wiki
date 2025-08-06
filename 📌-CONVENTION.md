@@ -70,7 +70,7 @@ resolves #
 ```
 <br><br>
 # 📂 FILE & FOLDER
-<h3>Next.js 폴더 구조</h3>
+📌<h3>Next.js folder structure</h3>
 
 형태 | 방식 | 예시 | url 노출 예시
 -- | -- | -- | --
@@ -82,5 +82,28 @@ Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a
 /shop/a/b/c |   |   |  
 Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
 /shop/a/b |   |   |  
-
-
+<br><br>
+📌<h3>Next.js file structure</h3>
+확장자 | 역할
+-- | --
+page.tsx | 해당 경로의 실제 페이지 컴포넌트
+layout.tsx | 해당 경로 및 하위 경로에 적용되는 레이아웃 컴포넌트
+error.tsx | 해당 경로에서 에러 발생 시 보여줄 에러 UI
+loading.tsx | 해당 경로에서 비동기 로딩 중 보여줄 UI (스켈레톤 UI)
+not-found.tsx | 404(찾을 수 없음) 상황에서 보여줄 UI
+template.tsx | 탐색 시 상태를 리셋하는 변화형 레이아웃
+global-error.tsx | 전체 앱 단위의 에러 처리 (루트 app 폴더에 위치)
+default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주는 fallback UI
+<br><br>
+📌<h3>general file structure</h3>
+구분 | 형태 | 방식 | 폴더 예시 | 파일 예시
+-- | -- | -- | -- | --
+파일 | 일반 | camelCase |   | userAuth.tsx
+파일 | 유틸 함수 | camelCase |   | validateEmail**.ts**
+파일 | 커스텀 훅 | camelCase |   | useUserAuth**.ts**
+파일 | 타입, 인터페이스 | camelCase.type |   | userProfile**.type.ts**
+파일 | CSS 모듈 | camelCase.module.css |   | button**.module.css**
+폴더 및 파일 | 컴포넌트 | PascalCase | Header | Header**.tsx**
+파일 | 정적 파일 (public) | camelCase |   | logoBlack**.webp**
+폴더 | 일반 | kebab-case | user-auth |  
+  |   |   |   |  
