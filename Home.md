@@ -1,3 +1,2 @@
-# 멋쟁이 사자처럼 13기 Final React Project 11팀 
-# 💞 1더하기1은귀요미 ⭐
+# 멋쟁이 사자처럼 13기 Final React Project 11팀 <br> 💞 1더하기1은귀요미 ⭐
 
