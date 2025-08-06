@@ -83,6 +83,7 @@ Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a
 /shop/a/b/c |   |   |  
 Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
 /shop/a/b |   |   |  
+
 <br><br>
 
 <h3>📌 Next.js file convention</h3>
