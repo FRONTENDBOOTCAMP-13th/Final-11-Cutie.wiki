@@ -68,6 +68,19 @@ bug/345-createproductpage
 
 resolves #
 ```
-
-
 <br><br>
+# 📂 FILE & FOLDER
+##Next.js 폴더 구조
+
+형태 | 방식 | 예시 | url 노출 예시
+-- | -- | -- | --
+라우팅 | lower | /login | /login
+라우트 그룹 | (lower) | /(user)/cart | /cart
+프라이빗 라우팅 | _lower | /_components | /
+동적 세그먼트 | [lower] | /[categoryId]/[itemId] | /books/123
+Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a
+/shop/a/b/c |   |   |  
+Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
+/shop/a/b |   |   |  
+
+
