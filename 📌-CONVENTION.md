@@ -110,5 +110,4 @@ default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주
 파일 | CSS 모듈 | camelCase.module.css |   | button**.module.css**
 폴더 및 파일 | 컴포넌트 | PascalCase | Header | Header**.tsx**
 파일 | 정적 파일 (public) | camelCase |   | logoBlack**.webp**
-폴더 | 일반 | kebab-case | user-auth |  
-  |   |   |   |  
+폴더 | 일반 | kebab-case | user-auth 
