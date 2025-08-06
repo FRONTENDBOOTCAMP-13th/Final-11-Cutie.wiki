@@ -82,7 +82,7 @@ resolves #
 Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a /shop/a/b/b |   |   |   
 Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop /shop/a/b |   |   |  
 
-<br><br>
+<br>
 
 <h3>📌 Next.js file convention</h3>
 
@@ -97,7 +97,7 @@ template.tsx | 탐색 시 상태를 리셋하는 변화형 레이아웃
 global-error.tsx | 전체 앱 단위의 에러 처리 (루트 app 폴더에 위치)
 default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주는 fallback UI
 
-<br><br>
+<br>
 
 <h3>📌 general file convention</h3>
 
@@ -111,3 +111,6 @@ default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주
 폴더 및 파일 | 컴포넌트 | PascalCase | Header | Header**.tsx**
 파일 | 정적 파일 (public) | camelCase |   | logoBlack**.webp**
 폴더 | 일반 | kebab-case | user-auth 
+
+<br><br>
+
