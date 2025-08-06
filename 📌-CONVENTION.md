@@ -79,9 +79,10 @@ resolves #
 라우트 그룹 | (lower) | /(user)/cart | /cart
 프라이빗 라우팅 | _lower | /_components | /
 동적 세그먼트 | [lower] | /[categoryId]/[itemId] | /books/123
-Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a
+Catch-all 세그먼트 | […lower] | /shop/[...slug] | /shop/a<br>
+/shop/a/b |   |   |  
 /shop/a/b/c |   |   |  
-Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
+Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop<br>
 /shop/a/b |   |   |  
 
 <br><br>
@@ -98,6 +99,7 @@ not-found.tsx | 404(찾을 수 없음) 상황에서 보여줄 UI
 template.tsx | 탐색 시 상태를 리셋하는 변화형 레이아웃
 global-error.tsx | 전체 앱 단위의 에러 처리 (루트 app 폴더에 위치)
 default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주는 fallback UI
+
 <br><br>
 
 <h3>📌 general file convention</h3>
