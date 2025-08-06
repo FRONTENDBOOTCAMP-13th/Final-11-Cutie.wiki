@@ -71,7 +71,7 @@ resolves #
 <br><br>
 # 📂 FILE & FOLDER
 
-📌<h3>Next.js folder structure</h3>
+<h3>📌 Next.js folder structure</h3>
 <br>
 형태 | 방식 | 예시 | url 노출 예시
 -- | -- | -- | --
@@ -85,7 +85,7 @@ Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
 /shop/a/b |   |   |  
 <br><br>
 
-📌<h3>Next.js file structure</h3>
+<h3>📌 Next.js file convention</h3>
 <br>
 확장자 | 역할
 -- | --
@@ -99,7 +99,7 @@ global-error.tsx | 전체 앱 단위의 에러 처리 (루트 app 폴더에 위�
 default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주는 fallback UI
 <br><br>
 
-📌<h3>general file structure</h3>
+<h3>📌 general file convention</h3>
 <br>
 구분 | 형태 | 방식 | 폴더 예시 | 파일 예시
 -- | -- | -- | -- | --
