@@ -117,5 +117,57 @@
 | **커뮤니케이션 도구**    | ![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)                                   |
 | **배포**              | ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)                                                                                                                                            |
 
-
 ---
+
+## PROJECT STRUCTURE 📁
+
+```
+📂FUNDREAM  
+└── 📂src  
+    ├── 📂app  
+    │   ├── 📂(main)  
+    │   │   ├── 📂accounts  
+    │   │   │   ├── 📂bookmark  
+    │   │   │   ├── 📂components  
+    │   │   │   ├── 📂fund  
+    │   │   │   ├── 📂myReview  
+    │   │   │   │   ├── 📂components  
+    │   │   │   │   └── 📂writeReview  
+    │   │   │   └── 📂purchase  
+    │   │   ├── 📂edit  
+    │   │   ├── 📂products  
+    │   │   │   ├── 📂new  
+    │   │   │   │   └── 📂detail  
+    │   │   │   └── 📂[id]  
+    │   │   │       ├── 📂edit  
+    │   │   │       └── 📂reviews  
+    │   │   └── 📂refund  
+    │   ├── 📂(simple)  
+    │   │   └── 📂checkout  
+    │   ├── 📂(user)  
+    │   │   ├── 📂login  
+    │   │   └── 📂signup  
+    │   └── 📂search  
+    ├── 📂assets  
+    │   ├── 📂icons  
+    │   └── 📂images  
+    ├── 📂components  
+    │   ├── 📂address  
+    │   ├── 📂button  
+    │   ├── 📂checkbox  
+    │   ├── 📂common  
+    │   ├── 📂form  
+    │   ├── 📂menu  
+    │   ├── 📂modal  
+    │   ├── 📂product  
+    │   ├── 📂review  
+    │   └── 📂term  
+    ├── 📂data  
+    │   ├── 📂actions  
+    │   └── 📂functions  
+    ├── 📂lib  
+    ├── 📂providers  
+    ├── 📂types  
+    ├── 📂utils  
+    └── 📂zustand  
+```
