@@ -70,7 +70,7 @@ resolves #
 ```
 <br><br>
 # 📂 FILE & FOLDER
-##Next.js 폴더 구조
+<h3>Next.js 폴더 구조</h3>
 
 형태 | 방식 | 예시 | url 노출 예시
 -- | -- | -- | --
