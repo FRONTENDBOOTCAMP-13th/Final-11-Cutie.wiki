@@ -2,6 +2,7 @@
 > LikeLion Frontend Bootcamp 13th Final React Project 11팀 
 
 🔗 [ ⭐ 펀드림 ⭐ 바로가기](https://final-11-cutie.vercel.app/)
+🔗 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/DjrVd9c4r2NXH6mgccFrjo/%ED%8E%80%EB%93%9C%EB%A6%BC-UI?node-id=512-3786&t=m06Afi4kqkXXVybr-1)
 
 # 👥 TEAM MEMBERS
 
