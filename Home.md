@@ -119,7 +119,7 @@
 
 ---
 
-# PROJECT STRUCTURE 📁
+# 📁 PROJECT STRUCTURE 
 
 ```
 📂FUNDREAM  
