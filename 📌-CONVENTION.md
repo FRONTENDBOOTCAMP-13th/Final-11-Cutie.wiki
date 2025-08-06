@@ -26,9 +26,9 @@
 <br><br>
 # 🏠 Git Branch Guide
 branch명 규칙 : 할일/이슈번호-주제(기능)
-- main: 배포 가능한 안정적인 코드.(작업 금지)
-- develop: 최신 개발 상태를 유지하는 브랜치.(개인브랜치에서 작업 후 병합)
-- feature: 새로운 기능 개발을 위한 브랜치.
+- main: 배포 가능한 안정적인 코드 (작업 금지)
+- develop: 최신 개발 상태를 유지하는 브랜치 (개인브랜치에서 작업 후 병합)
+- feature: 새로운 기능 개발을 위한 브랜치
 ```bash
 feature/123-mainpage
 bug/345-createproductpage
