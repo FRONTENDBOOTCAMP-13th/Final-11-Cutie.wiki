@@ -72,7 +72,7 @@ resolves #
 # 📂 FILE & FOLDER
 
 <h3>📌 Next.js folder structure</h3>
-<br>
+
 형태 | 방식 | 예시 | url 노출 예시
 -- | -- | -- | --
 라우팅 | lower | /login | /login
@@ -86,7 +86,7 @@ Optional Catch-all 세그먼트 | [[…lower]] | /shop/[...slug] | /shop
 <br><br>
 
 <h3>📌 Next.js file convention</h3>
-<br>
+
 확장자 | 역할
 -- | --
 page.tsx | 해당 경로의 실제 페이지 컴포넌트
@@ -100,7 +100,7 @@ default.tsx | Parallel Routes에서 특정 슬롯이 비어 있을 때 보여주
 <br><br>
 
 <h3>📌 general file convention</h3>
-<br>
+
 구분 | 형태 | 방식 | 폴더 예시 | 파일 예시
 -- | -- | -- | -- | --
 파일 | 일반 | camelCase |   | userAuth.tsx
