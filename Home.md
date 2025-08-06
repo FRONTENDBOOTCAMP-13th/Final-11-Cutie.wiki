@@ -1,6 +1,8 @@
 # 💞 1더하기1은귀요미 ⭐
 > LikeLion Frontend Bootcamp 13th Final React Project 11팀 
 
+🔗 [ ⭐ 펀드림 ⭐ 바로가기](https://final-11-cutie.vercel.app/)
+
 # 👥 TEAM MEMBERS
 
 | <img src="https://github.com/FRONTENDBOOTCAMP-13th/Final-11-Cutie/blob/develop/src/assets/images/dororo.png?raw=true" width="150"/> | <img src="https://github.com/FRONTENDBOOTCAMP-13th/Final-11-Cutie/blob/develop/src/assets/images/tamama.png?raw=true" width="150"/> | <img src="https://github.com/FRONTENDBOOTCAMP-13th/Final-11-Cutie/blob/develop/src/assets/images/keroro.png?raw=true" width="150"/> | <img src="https://github.com/FRONTENDBOOTCAMP-13th/Final-11-Cutie/blob/develop/src/assets/images/kururu.png?raw=true" width="150"/> | <img src="https://github.com/FRONTENDBOOTCAMP-13th/Final-11-Cutie/blob/develop/src/assets/images/giroro.png?raw=true" width="150"/> |
