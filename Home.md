@@ -6,7 +6,7 @@
 
 <br>
 
-🔗 [ ⭐펀드림⭐ 바로가기](https://final-11-cutie.vercel.app/) 
+🔗 [ 펀드림 바로가기](https://final-11-cutie.vercel.app/) 
 <br><br>
 🔗 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/DjrVd9c4r2NXH6mgccFrjo/%ED%8E%80%EB%93%9C%EB%A6%BC-UI?node-id=512-3786&t=m06Afi4kqkXXVybr-1)
 
@@ -26,10 +26,10 @@
 
 # 📋 PROJECT OVERVIEW
 
-## 🌟 프로젝트 이름
+## 프로젝트 이름
 **펀드림 (FunDream)**
 
-## 🎯 프로젝트 목적
+## 프로젝트 목적
 사용자가 관심 있는 상품이나 아이디어에 **직접 펀딩**하여,  
 판매자가 **목표 금액을 달성하면 제작 및 배송**이 이루어지는  
 **크라우드 펀딩 플랫폼**을 개발합니다.  
@@ -90,7 +90,7 @@
 
 
 
-## 🌟 기대 효과
+## 기대 효과
 - **사용자는** 관심 있는 상품이나 아이디어에 직접 참여함으로써  
   단순한 소비를 넘어 **가치 있는 소비 경험**을 얻을 수 있습니다.
 
